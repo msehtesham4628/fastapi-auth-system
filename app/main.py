@@ -59,3 +59,4 @@ def refresh_token(refresh_token: str):
         return {"access_token": new_access}
     except JWTError:
         raise HTTPException(status_code=401, detail="Invalid refresh token")
+
